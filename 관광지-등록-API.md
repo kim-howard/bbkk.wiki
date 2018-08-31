@@ -1,7 +1,6 @@
 ## Register PlayLand Card API
 
 ### Request
-
 - endpoint: POST /v1/register/playland
 - body
 
@@ -18,7 +17,6 @@
 - 이미지는 5장까지만 업로드가 가능합니다.
 
 ### Response
-
 - body
 
 | key | value | type | info | essential |
@@ -37,4 +35,14 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 400 | int | 응답 코드 | true |
-| msg | Bad Request | string | 응답 메시지 | true |
+| msg | 등록 가능한 이미지수 수를 초과 하였습니다. | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
+
+#### Internal ServerError
+- 서버 에러
+- body
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| code | 500 | int | 응답 코드 | true |
+| msg | Internal Server Error | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
