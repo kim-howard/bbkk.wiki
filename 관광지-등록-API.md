@@ -41,6 +41,7 @@
 #### Internal ServerError
 - 서버 에러
 - body
+
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 500 | int | 응답 코드 | true |
