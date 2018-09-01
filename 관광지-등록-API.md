@@ -16,7 +16,7 @@
 | title | 한강 나들이 | string | 카드 제목 | true |
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
-| images | 128973hbzshak21+=2=12.. | string | 이미지 | false |
+| images | 128973hbzshak21+=2=12.. | string | 이미지 | true |
 
 - images는 이미지의 바이너리 데이트를 base64인코딩한 값으로 보내야 합니다.
 - 이미지가 여러장일 경우 **,** 로 구분하여 보내야 합니다.
