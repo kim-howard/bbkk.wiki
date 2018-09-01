@@ -12,7 +12,6 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| nickname | 타락한 망둥어  | string | 여행자 닉네임 | true |
 | title | 한강 나들이 | string | 카드 제목 | true |
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
