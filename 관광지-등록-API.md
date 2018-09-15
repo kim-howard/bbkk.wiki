@@ -7,6 +7,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | title | 한강 나들이 | string | 카드 제목 | true |
+| season | AUTUMN | enum | 계절타입 | true |
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
 | images | 128973hbzshak21+=2=12.. | string | 이미지 | true |
@@ -29,6 +30,7 @@
 - 필수 파라미터들이 빠진 경우
 - 이미지가 5장 초과인 경우
 - 이미지 데이터가 Base64 색인표의 문자가 아닌 경우
+- 계절 enum값이 맞지 않을 경우
 - body
 
 | key | value | type | info | essential |
