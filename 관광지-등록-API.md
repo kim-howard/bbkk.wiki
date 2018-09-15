@@ -31,6 +31,7 @@
 - 이미지가 5장 초과인 경우
 - 이미지 데이터가 Base64 색인표의 문자가 아닌 경우
 - 계절 enum값이 맞지 않을 경우
+- status code : 400
 - body
 
 | key | value | type | info | essential |
@@ -39,8 +40,20 @@
 | msg | 등록 가능한 이미지수 수를 초과 하였습니다. | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
+#### Not Found Taveler
+- 카드 등록하는 여행자의 정보가 존재하지 않을 경우
+- status code : 200
+- body
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| code | 4004 | int | 응답 코드 | true |
+| msg | Not found traveler | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
+
 #### Internal ServerError
 - 서버 에러
+- status code : 500
 - body
 
 | key | value | type | info | essential |
