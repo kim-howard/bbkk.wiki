@@ -2,12 +2,6 @@
 
 ### Request
 - endpoint: POST /v1/register/playland
-- header
-
-| key | value | type | info | essential |
-|:---:|:-----:|:----:|:----:|:---------:|
-| Access-Token | akcuaioefdaslkjv | string | 토큰 | true |
-
 - body
 
 | key | value | type | info | essential |
