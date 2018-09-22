@@ -1,7 +1,7 @@
 ## Delete PlayLand Card API
 
 ### Request
-- endpoint: DELETE /v1/delete/playland/{playland_id}
+- endpoint: DELETE /v1/playland/delete/{playland_id}
 
 ### Response
 - body
