@@ -13,7 +13,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | nickname | 코딩하는 오징어 | int | 응답 코드 | true |
-| property | PROGRAMMER | string | 응답 메시지 | true |
+| property | PROGRAMMER | enum(PROGRAMMER,BEGGER...협의) | 응답 메시지 | true |
 
 ### Success
 - status code : 200
