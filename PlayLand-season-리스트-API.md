@@ -1,1 +1,1 @@
-## Selector PlayLand Season API
+## Selector PlayLand season API
