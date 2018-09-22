@@ -1,7 +1,7 @@
 ## Register PlayLand Card API
 
 ### Request
-- endpoint: POST /v1/register/playland
+- endpoint: POST /v1/playland/register
 - body
 
 | key | value | type | info | essential |
