@@ -11,7 +11,9 @@
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
 
-### Response
+### Success
+
+#### Response
 - body
 
 | key | value | type | info | essential |
