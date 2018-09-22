@@ -8,7 +8,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | id | 1 | int | playland pk | true |
 | title | 한강 나들이 | string | 카드 제목 | true |
-| season | AUTUMN | enum | 계절타입 | true |
+| season | AUTUMN | enum(SPRING,SUMMER,AUTUMN,WINTER) | 계절타입 | true |
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
 
@@ -29,7 +29,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | id | 1 | int | playland pk | true |
 | title | 한강 나들이 | string | 카드 제목 | true |
-| season | AUTUMN | enum | 계절타입 | true |
+| season | AUTUMN | enum(SPRING,SUMMER,AUTUMN,WINTER) | 계절타입 | true |
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
 | image_url | https://skjasf/bbkk/playland/askdf1.png,... | string | 이미지 url | true |
