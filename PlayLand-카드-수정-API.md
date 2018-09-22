@@ -1,7 +1,7 @@
 ## Update PlayLand Card API
 
 ### Request
-- endpoint: PUT /v1/update/playland/{playland_id}
+- endpoint: PUT /v1/playland/update/{playland_id}
 - body
 
 | key | value | type | info | essential |
