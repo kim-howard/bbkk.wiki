@@ -1,4 +1,4 @@
-## Register Traveler API
+## Confirm Traveler API
 
 ### Request
 - endpoint: GET /v1/traveler/confirm
