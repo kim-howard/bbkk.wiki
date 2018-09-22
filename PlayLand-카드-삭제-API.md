@@ -3,6 +3,8 @@
 ### Request
 - endpoint: DELETE /v1/playland/delete/{playland_id}
 
+### Success
+
 ### Response
 - body
 
