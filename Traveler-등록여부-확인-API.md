@@ -26,7 +26,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | id | 1 | int | 유저 pk | true |
 | nickname | 코딩하는 오징어 | string | 닉네임 | true |
-| property | PROGRAMMER | string | 여행자 타입 | true |
+| property | PROGRAMMER | enum | 여행자 타입 | true |
 
 #### 등록되어있지 않은 uuid인 경우
 - status code : 200
