@@ -6,6 +6,7 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
+| traveler_id | 1 | int | traveler pk | true |
 | title | 한강 나들이 | string | 카드 제목 | true |
 | season | AUTUMN | enum | 계절타입 | true |
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
