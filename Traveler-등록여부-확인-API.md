@@ -28,6 +28,19 @@
 | nickname | 코딩하는 오징어 | string | 닉네임 | true |
 | property | PROGRAMMER | enum | 여행자 타입 | true |
 
+- example
+```json
+{
+    "code": 200,
+    "msg": "OK",
+    "result": {
+        "id": 1,
+        "nickname": "codingsquid",
+        "property": "PROGRAMMER"
+    }
+}
+```
+
 #### 등록되어있지 않은 uuid인 경우
 - status code : 200
 - body
@@ -36,6 +49,15 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 4004 | int | 응답 코드 | true |
 | msg | Not found traveler | string | 응답 메시지 | true |
+
+- example
+```json
+{
+    "code": 4004,
+    "msg": "Not found traveler",
+    "timestamp": "2018-09-23T02:46:59"
+}
+```
 
 ### Fail
 
