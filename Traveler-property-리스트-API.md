@@ -1,1 +1,0 @@
-## Selector Traveler property API
