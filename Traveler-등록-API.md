@@ -33,6 +33,19 @@
 | nickname | 코딩하는 오징어 | string | 닉네임 | true |
 | property | PROGRAMMER | enum | 여행자 타입 | true |
 
+- example
+```json
+{
+    "code": 200,
+    "msg": "OK",
+    "result": {
+        "id": 1,
+        "nickname": "codingsquid",
+        "property": "PROGRAMMER"
+    }
+}
+```
+
 ### Fail
 
 #### Bad Request
