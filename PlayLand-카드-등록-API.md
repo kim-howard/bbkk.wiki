@@ -20,6 +20,7 @@
 ### Success
 
 ### Response
+- status code: 204
 - body
 
 | key | value | type | info | essential |
