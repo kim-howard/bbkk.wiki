@@ -1,7 +1,7 @@
 ## Register Traveler API
 
 ### Request
-- endpoint: GET /v1/traveler/register
+- endpoint: POST /v1/traveler/register
 - header
 
 | key | value | type | info | essential |
