@@ -15,6 +15,7 @@
 ### Success
 
 #### Response
+- status code: 200
 - body
 
 | key | value | type | info | essential |
@@ -36,6 +37,22 @@
 | likeCnt | 0 | int | 좋아요 수 | true |
 
 - image url은 ','로 구분되어 여러 장이 주어질 수 있습니다.
+- example
+```json
+{
+    "code": 200,
+    "msg": "OK",
+    "result": {
+        "id": 2,
+        "title": "hello update playland",
+        "season": "AUTUMN",
+        "content": "update test",
+        "position": "in my home",
+        "imageUrl": "https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-0.png,https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-1.png",
+        "likeCnt": 0
+    }
+}
+```
 
 ### Fail
 
