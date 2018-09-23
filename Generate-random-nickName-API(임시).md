@@ -2,7 +2,9 @@
 - endpoint: GET /v1/generate/nickname
 
 ## Response
+- status code: 200
 - body
+
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 200 | int | 응답 코드 | true |
