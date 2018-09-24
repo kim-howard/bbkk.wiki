@@ -61,7 +61,7 @@
     }
 }
 ```
-
+- 피드의 정렬은 카드 작성 최신 순입니다.
 ### Fail
 
 #### Internal ServerError
