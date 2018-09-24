@@ -1,5 +1,5 @@
 ## Feed PlayLand API
-
+(카드 작성자를 같이 내려줘야 할까??)
 ### Request
 - endpoint: GET /v1/playland/feed?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}
 - query parameter
