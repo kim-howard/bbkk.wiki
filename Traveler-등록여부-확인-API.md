@@ -16,8 +16,8 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| code | 200 | int | 응답 코드 | true |
-| msg | OK | string | 응답 메시지 | true |
+| code | 409 | int | 응답 코드 | true |
+| msg | Confilct | string | 응답 메시지 | true |
 | result |  | json object | 결과 값 | true |
 
 - result
