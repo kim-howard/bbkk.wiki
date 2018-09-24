@@ -49,18 +49,28 @@
 ### Fail
 
 #### Bad Request
+- 필수 파라미터가 빠진 경우
+- status code : 400
+- body
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| code | 400 | int | 응답 코드 | true |
+| msg | 이미 등록된 유저입니다. | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
+
+#### Duplicated Request
 - header에 uuid값이 없는 경우
-- 등록되어야하는 필수 파라미터 값이 없는 경우
 - status code : 409
 - body
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 409 | int | 응답 코드 | true |
-| msg | 이미 등록된 유저입니다. | string | 응답 메시지 | true |
+| msg | Bad Request | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
-#### Duplicated Taveler
+#### Not Found Traveler
 - 카드 등록하는 여행자의 정보가 존재하지 않을 경우
 - status code : 200
 - body
