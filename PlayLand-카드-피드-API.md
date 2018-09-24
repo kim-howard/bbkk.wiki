@@ -29,7 +29,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | next_cursor | {cursor + size} | int | 다음 offset | true |
 | total_size | 300 | int | 카드 총 갯수 | true |
-| popular_data | [example](#ex1) 참조 | json array | 좋아요가 많은 상위 3개 카드 | true |
+| popular_data | [example](#ex1) 참조 | json array | 좋아요가 많은 상위 카드(rank_data_size만큼) | true |
 | data | [example](#ex1) 참조 | json array | 피드 데이터 | true |
 
 - image_url은 ','로 이미지들을 구분합니다.
