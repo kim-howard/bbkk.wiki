@@ -48,6 +48,11 @@
           "content": "update test A",
           "position": "in my home A",
           "imageUrl": "https://s3.a...",
+          "traveler": {
+            "id": 1,
+            "nickname": "코딩하는 오징어",
+            "property": "PROGRAMMER"
+          },
           "likeCnt": 14
         },
         {
@@ -57,6 +62,11 @@
           "content": "update test B",
           "position": "in my home B",
           "imageUrl": "https://s3.a...",
+          "traveler": {
+            "id": 1,
+            "nickname": "코딩하는 오징어",
+            "property": "PROGRAMMER"
+          },
           "likeCnt": 12
         },
         {
@@ -66,6 +76,11 @@
           "content": "update test C",
           "position": "in my home C",
           "imageUrl": "https://s3.a...",
+          "traveler": {
+            "id": 1,
+            "nickname": "코딩하는 오징어",
+            "property": "PROGRAMMER"
+          },
           "likeCnt": 7
         }
       ],
@@ -77,6 +92,11 @@
           "content": "update test A",
           "position": "in my home A",
           "imageUrl": "https://s3.a...",
+          "traveler": {
+            "id": 1,
+            "nickname": "코딩하는 오징어",
+            "property": "PROGRAMMER"
+          },
           "likeCnt": 0
         },
         {
@@ -86,6 +106,11 @@
           "content": "update test B",
           "position": "in my home B",
           "imageUrl": "https://s3.a...",
+          "traveler": {
+            "id": 1,
+            "nickname": "코딩하는 오징어",
+            "property": "PROGRAMMER"
+          },
           "likeCnt": 0
         },
         {
@@ -95,6 +120,11 @@
           "content": "update test C",
           "position": "in my home C",
           "imageUrl": "https://s3.a...",
+          "traveler": {
+            "id": 1,
+            "nickname": "코딩하는 오징어",
+            "property": "PROGRAMMER"
+          },
           "likeCnt": 0
         }...
       ]
