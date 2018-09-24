@@ -49,6 +49,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 4004 | int | 응답 코드 | true |
 | msg | Not found traveler | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 예외 발생 시간 | true |
 
 - example
 ```json
