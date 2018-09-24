@@ -1,5 +1,5 @@
 ## Feed PlayLand API
-(카드 작성자를 같이 내려줘야 할까??)
+
 ### Request
 - endpoint: GET /v1/playland/feed?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}
 - query parameter
@@ -7,7 +7,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | cursor | 0 | int | offset | false (default: true) |
-| size | 20 | int | 한번에 가져올 카드 수 | false (default: 20) |
+| size | 10 | int | 한번에 가져올 카드 수 | false (default: 10) |
 | rank-flag | true | boolean | 상위 카드 옵션 | false (default: true) |
 | rank-data-size | 3 | int | 상위 카드를 가져올 갯수 | false (default: 3) |
 
@@ -47,13 +47,13 @@
           "season": "AUTUMN",
           "content": "update test A",
           "position": "in my home A",
-          "imageUrl": "https://s3.a...",
+          "image_url": "https://s3.a...",
           "traveler": {
             "id": 1,
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "likeCnt": 14
+          "like_cnt": 14
         },
         {
           "id": 2,
@@ -61,13 +61,13 @@
           "season": "AUTUMN",
           "content": "update test B",
           "position": "in my home B",
-          "imageUrl": "https://s3.a...",
+          "image_url": "https://s3.a...",
           "traveler": {
             "id": 1,
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "likeCnt": 12
+          "like_cnt": 12
         },
         {
           "id": 3,
@@ -75,13 +75,13 @@
           "season": "AUTUMN",
           "content": "update test C",
           "position": "in my home C",
-          "imageUrl": "https://s3.a...",
+          "image_url": "https://s3.a...",
           "traveler": {
             "id": 1,
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "likeCnt": 7
+          "like_cnt": 7
         }
       ],
       "data": [
@@ -91,13 +91,13 @@
           "season": "AUTUMN",
           "content": "update test A",
           "position": "in my home A",
-          "imageUrl": "https://s3.a...",
+          "image_url": "https://s3.a...",
           "traveler": {
             "id": 1,
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "likeCnt": 0
+          "like_cnt": 0
         },
         {
           "id": 2,
@@ -105,13 +105,13 @@
           "season": "AUTUMN",
           "content": "update test B",
           "position": "in my home B",
-          "imageUrl": "https://s3.a...",
+          "image_url": "https://s3.a...",
           "traveler": {
             "id": 1,
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "likeCnt": 0
+          "like_cnt": 0
         },
         {
           "id": 3,
@@ -119,13 +119,13 @@
           "season": "AUTUMN",
           "content": "update test C",
           "position": "in my home C",
-          "imageUrl": "https://s3.a...",
+          "image_url": "https://s3.a...",
           "traveler": {
             "id": 1,
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "likeCnt": 0
+          "like_cnt": 0
         }...
       ]
     }
