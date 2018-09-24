@@ -56,7 +56,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 400 | int | 응답 코드 | true |
-| msg | 이미 등록된 유저입니다. | string | 응답 메시지 | true |
+| msg | Bad Request | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Duplicated Request
@@ -67,7 +67,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 409 | int | 응답 코드 | true |
-| msg | Bad Request | string | 응답 메시지 | true |
+| msg | 이미 등록된 유저입니다. | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Not Found Traveler
