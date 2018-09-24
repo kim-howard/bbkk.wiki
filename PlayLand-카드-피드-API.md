@@ -33,6 +33,7 @@
 | data | [example](#ex1) 참조 | json array | 피드 데이터 | true |
 
 - image_url은 ','로 이미지들을 구분합니다.
+- data는 created_at을 기준으로 내림차순 입니다.
 - example<a id="ex1"></a>
 ```json
 {
@@ -54,7 +55,8 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 14
+          "like_cnt": 14,
+          "created_at": "2018-09-24T09:00:36"
         },
         {
           "id": 2,
@@ -68,7 +70,8 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 12
+          "like_cnt": 12,
+          "created_at": "2018-09-24T09:00:40"
         },
         {
           "id": 3,
@@ -82,7 +85,8 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 7
+          "like_cnt": 7,
+          "created_at": "2018-09-24T09:00:35"
         }
       ],
       "data": [
@@ -98,7 +102,8 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 0
+          "like_cnt": 0,
+          "created_at": "2018-09-24T09:00:30"
         },
         {
           "id": 2,
@@ -112,7 +117,8 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 0
+          "like_cnt": 0,
+          "created_at": "2018-09-24T09:00:20"
         },
         {
           "id": 3,
@@ -126,7 +132,8 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 0
+          "like_cnt": 0,
+          "created_at": "2018-09-24T09:00:15"
         }...
       ]
     }
