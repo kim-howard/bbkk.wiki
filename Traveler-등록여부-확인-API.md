@@ -31,8 +31,8 @@
 - example
 ```json
 {
-    "code": 200,
-    "msg": "OK",
+    "code": 409,
+    "msg": "Conflict",
     "result": {
         "id": 1,
         "nickname": "codingsquid",
