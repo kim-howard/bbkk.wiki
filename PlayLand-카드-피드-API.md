@@ -32,6 +32,7 @@
 | popular_data | [example](#ex1) 참조 | json array | 좋아요가 많은 상위 3개 카드 | true |
 | data | [example](#ex1) 참조 | json array | 피드 데이터 | true |
 
+- image_url은 ','로 이미지들을 구분합니다.
 - example<a id="ex1"></a>
 ```json
 {
