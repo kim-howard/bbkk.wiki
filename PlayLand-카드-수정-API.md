@@ -34,7 +34,7 @@
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
 | image_url | https://skjasf/bbkk/playland/askdf1.png,... | string | 이미지 url | true |
-| likeCnt | 0 | int | 좋아요 수 | true |
+| like_cnt | 0 | int | 좋아요 수 | true |
 
 - image url은 ','로 구분되어 여러 장이 주어질 수 있습니다.
 - example
@@ -48,8 +48,8 @@
         "season": "AUTUMN",
         "content": "update test",
         "position": "in my home",
-        "imageUrl": "https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-0.png,https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-1.png",
-        "likeCnt": 0
+        "image_url": "https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-0.png,https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-1.png",
+        "like_cnt": 0
     }
 }
 ```
