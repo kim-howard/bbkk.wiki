@@ -1,7 +1,17 @@
 ## Feed PlayLand API
 
 ### Request
-- endpoint: GET /v1/playland/feed?cursor={cursor}&size={size}
+- endpoint: GET /v1/playland/feed?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}
+- query parameter
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| cursor | 0 | int | offset | false (default: true) |
+| size | 20 | int | 한번에 가져올 카드 수 | false (default: 20) |
+| rank-flag | true | boolean | 상위 카드 옵션 | false (default: true) |
+| rank-data-size | 3 | int | 상위 카드를 가져올 갯수 | false (default: 3) |
+
+- rank-flag가 true라면 상위 랭크 카드를 보여준다.(rank-data-size만큼 가져온다.)
 
 ### Success
 - status code : 200
@@ -19,6 +29,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | next_cursor | {cursor + size} | int | 다음 offset | true |
 | total_size | 300 | int | 카드 총 갯수 | true |
+| popular_data | [example](#ex1) 참조 | json array | 좋아요가 많은 상위 3개 카드 | true |
 | data | [example](#ex1) 참조 | json array | 피드 데이터 | true |
 
 - example<a id="ex1"></a>
@@ -29,6 +40,35 @@
     "result": {
       "next_cursor": 10,
       "total_size": 300,
+      "popular_data": [
+        {
+          "id": 1,
+          "title": "hello update playland A",
+          "season": "AUTUMN",
+          "content": "update test A",
+          "position": "in my home A",
+          "imageUrl": "https://s3.a...",
+          "likeCnt": 14
+        },
+        {
+          "id": 2,
+          "title": "hello update playland B",
+          "season": "AUTUMN",
+          "content": "update test B",
+          "position": "in my home B",
+          "imageUrl": "https://s3.a...",
+          "likeCnt": 12
+        },
+        {
+          "id": 3,
+          "title": "hello update playland C",
+          "season": "AUTUMN",
+          "content": "update test C",
+          "position": "in my home C",
+          "imageUrl": "https://s3.a...",
+          "likeCnt": 7
+        }
+      ],
       "data": [
         {
           "id": 1,
@@ -61,8 +101,18 @@
     }
 }
 ```
-- 피드의 정렬은 카드 작성 최신 순입니다.
 ### Fail
+
+#### Not Acceptable
+- cursor가 (total_size - 1) 보다 클 경우
+- status code : 406
+- body
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| code | 406 | int | 응답 코드 | true |
+| msg | Not Acceptable | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Internal ServerError
 - 서버 에러
