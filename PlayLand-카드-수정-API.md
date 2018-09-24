@@ -49,7 +49,8 @@
         "content": "update test",
         "position": "in my home",
         "image_url": "https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-0.png,https://s3.ap-northeast-2.amazonaws.com/bbkk/playLand/1/WINTER/7L2U65Sp7ZWY64qUIOyYpOynleyWtCDruJTroZzqt7g-1.png",
-        "like_cnt": 0
+        "like_cnt": 0,
+        "created_at": "2018-09-24T09:00:15"
     }
 }
 ```
