@@ -1,7 +1,7 @@
 ## PlayLand Comment API
 
 ### Request
-- endpoint: POST /v1/react/comment/playland/{playland_id}
+- endpoint: POST /v1/react/comment/playland
 - body
 
 | key | value | type | info | essential |
