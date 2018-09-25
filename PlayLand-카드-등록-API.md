@@ -8,6 +8,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | traveler_id | 1 | int | traveler pk | true |
 | title | 한강 나들이 | string | 카드 제목 | true |
+| category | 한강 유원지 | string | 카드 카테고리 | true |
 | season | AUTUMN | enum(SPRING,SUMMER,AUTUMN,WINTER) | 계절타입 | true |
 | content | 맥주 한잔 하기 좋은 곳 | string | 카드 내용 | true |
 | position | 뚝섬 유원지 2번 출구 앞 | string | 관광 명소 위치 | true |
