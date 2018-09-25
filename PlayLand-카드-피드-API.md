@@ -46,6 +46,7 @@
         {
           "id": 1,
           "title": "hello update playland A",
+          "category": "update category field",
           "season": "AUTUMN",
           "content": "update test A",
           "position": "in my home A",
@@ -61,6 +62,7 @@
         {
           "id": 2,
           "title": "hello update playland B",
+          "category": "update category field",
           "season": "AUTUMN",
           "content": "update test B",
           "position": "in my home B",
@@ -76,6 +78,7 @@
         {
           "id": 3,
           "title": "hello update playland C",
+          "category": "update category field",
           "season": "AUTUMN",
           "content": "update test C",
           "position": "in my home C",
@@ -93,6 +96,7 @@
         {
           "id": 1,
           "title": "hello update playland A",
+          "category": "update category field",
           "season": "AUTUMN",
           "content": "update test A",
           "position": "in my home A",
@@ -108,6 +112,7 @@
         {
           "id": 2,
           "title": "hello update playland B",
+          "category": "update category field",
           "season": "AUTUMN",
           "content": "update test B",
           "position": "in my home B",
@@ -123,6 +128,7 @@
         {
           "id": 3,
           "title": "hello update playland C",
+          "category": "update category field",
           "season": "AUTUMN",
           "content": "update test C",
           "position": "in my home C",
