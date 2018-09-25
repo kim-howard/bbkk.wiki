@@ -24,7 +24,7 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| next_cursor | {cursor + size} | int | 다음 offset | true |
+| next_cursor | {cursor + 응답 받은 size} | int | 다음 offset | true |
 | total_size | 300 | int | 댓글 총 갯수 | true |
 | popular_comment | [example](#ex1) 참조 | json array | 좋아요가 많은 상위 3개 댓글 | true |
 | comment | [example](#ex1) 참조 | json array | 피드 댓글 데이터 | true |
