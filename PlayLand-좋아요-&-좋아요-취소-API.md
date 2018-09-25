@@ -1,4 +1,4 @@
-## PlayLand Like Or Like Cancel API
+## PlayLand Like API
 
 ### Request
 - endpoint: POST /v1/react/like/playland
@@ -46,6 +46,8 @@
 | code | 500 | int | 응답 코드 | true |
 | msg | Internal Server Error | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
+
+## PlayLand Like Cancel API
 
 ### Request
 - endpoint: PUT /v1/react/like/cancel/playland
