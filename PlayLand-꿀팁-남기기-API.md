@@ -1,4 +1,4 @@
-## PlayLand Comment API
+## PlayLand Review API
 
 ### Request
 - endpoint: POST /v1/react/review/playland
