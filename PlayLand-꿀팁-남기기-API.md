@@ -96,6 +96,16 @@
 
 ### Fail
 
+#### Not Found Traveler
+- status code : 200
+- body
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| code | 4004 | int | 응답 코드 | true |
+| msg | Not found traveler | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 예외 발생 시간 | true |
+
 #### Not Found PlayLand
 - 댓글을 남길 playland가 존재하지 않을 경우
 - status code : 200
