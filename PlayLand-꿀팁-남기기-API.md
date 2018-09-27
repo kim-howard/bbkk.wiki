@@ -8,7 +8,7 @@
 |:---:|:-----:|:----:|:----:|:---------:|
 | traveler_id | 1 | int | 댓글 작성자 pk | true |
 | playland_id | 1 | int | 카드(관광지) pk | true |
-| content | 넌 나에게 모욕감을 줬어 | string | 댓글 | true |
+| review | 넌 나에게 모욕감을 줬어 | string | 댓글 | true |
 
 ### Success
 - status code : 200
