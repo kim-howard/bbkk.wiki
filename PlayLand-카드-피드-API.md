@@ -12,6 +12,14 @@
 | rank-data-size | 3 | int | 상위 카드를 가져올 갯수 | false (default: 3) |
 
 - rank-flag가 true라면 상위 랭크 카드를 보여준다.(rank-data-size만큼 가져온다.)
+**rank-falg가 false이면 popular_data는 null 값이다.**
+```json
+{
+  ...,
+  "popular_data": null,
+  ...
+}
+```
 
 ### Success
 - status code : 200
