@@ -22,7 +22,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 4004 | int | 응답 코드 | true |
-| msg | Internal Server Error | string | 응답 메시지 | true |
+| msg | Not found playLand | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Not found traveler
@@ -33,7 +33,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 500 | int | 응답 코드 | true |
-| msg | Internal Server Error | string | 응답 메시지 | true |
+| msg | Not found traveler | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Internal ServerError
@@ -71,7 +71,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 4004 | int | 응답 코드 | true |
-| msg | Internal Server Error | string | 응답 메시지 | true |
+| msg | Not found playLand | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Not found traveler
@@ -82,7 +82,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 500 | int | 응답 코드 | true |
-| msg | Internal Server Error | string | 응답 메시지 | true |
+| msg | Not found traveler | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Internal ServerError
