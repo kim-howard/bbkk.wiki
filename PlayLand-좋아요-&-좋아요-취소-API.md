@@ -6,8 +6,8 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| playland-id | 1 | int | 카드(관광지) pk | true |
-| traveler-id | 1 | int | 댓글 작성자 pk | true |
+| playland_id | 1 | int | 카드(관광지) pk | true |
+| traveler_id | 1 | int | 댓글 작성자 pk | true |
 
 ### Success
 - status code : 204
@@ -55,8 +55,8 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| playland-id | 1 | int | 카드(관광지) pk | true |
-| traveler-id | 1 | int | 댓글 작성자 pk | true |
+| playland_id | 1 | int | 카드(관광지) pk | true |
+| traveler_id | 1 | int | 댓글 작성자 pk | true |
 
 ### Success
 - status code : 204
