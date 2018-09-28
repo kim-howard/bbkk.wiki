@@ -1,7 +1,7 @@
 ## PlayLand Delete Review API
 
 ### Request
-- endpoint: DELETE /v1/review/delete
+- endpoint: DELETE /v1/react/review/delete
 - body
 
 | key | value | type | info | essential |
