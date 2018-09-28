@@ -57,6 +57,7 @@
     "total_size": 300,
     "popular_review": [
       {
+        "id": 1,
         "traveler_id": 1,
         "nickname": "코딩하는 오징어",
         "content": "넌 나에게 모욕감을 줬어",
@@ -65,6 +66,7 @@
         "review_at": "2018-09-26T14:47:22"
       },
       {
+        "id": 2,
         "traveler_id": 3,
         "nickname": "노래하는 오징어",
         "content": "넌 나에게 모욕감을 줬어",
@@ -73,6 +75,7 @@
         "review_at": "2018-09-26T14:47:10"
       },
       {
+        "id": 3,
         "traveler_id": 2,
         "nickname": "게임하는 오징어",
         "content": "넌 나에게 모욕감을 줬어",
@@ -83,6 +86,7 @@
     ],
     "comment": [
       {
+        "id": 4,
         "traveler_id": 4,
         "nickname": "문서쓰는 오징어",
         "content": "넌 나에게 모욕감을 줬어",
@@ -91,6 +95,7 @@
         "review_at": "2018-09-26T14:47:22"
       },
       {
+        "id": 5,
         "traveler_id": 5,
         "nickname": "욕하는 오징어",
         "content": "넌 나에게 모욕감을 줬어",
@@ -99,6 +104,7 @@
         "review_at": "2018-09-26T14:47:12"
       },
       {
+        "id": 6,
         "traveler_id": 6,
         "nickname": "해킹하는 오징어",
         "content": "넌 나에게 모욕감을 줬어",
