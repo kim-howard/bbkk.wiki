@@ -1,7 +1,13 @@
 ## PlayLand Retreieve Review API
 
 ### Request
-- endpoint: POST /v1/review/feed?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}
+- endpoint: POST /v1/review/feed/{playland_id}?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}
+- path variable
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| playland_id | 1 | int | 카드 pk | true |
+
 - query parameter
 
 | key | value | type | info | essential |
