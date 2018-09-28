@@ -1,14 +1,17 @@
 ## PlayLand Retreieve Review API
 
 ### Request
-- endpoint: POST /v1/review/feed?
-- body
+- endpoint: POST /v1/review/feed?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}
+- query parameter
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| traveler_id | 1 | int | 댓글 작성자 pk | true |
-| playland_id | 1 | int | 카드(관광지) pk | true |
-| content | 넌 나에게 모욕감을 줬어 | string | 댓글 | true |
+| cursor | 0 | int | offset | false (default: true) |
+| size | 10 | int | 한번에 가져올 꿀팁 수 | false (default: 10) |
+| rank-flag | true | boolean | 상위 꿀팁 옵션 | false (default: true) |
+| rank-data-size | 3 | int | 상위 꿀팁을 가져올 갯수 | false (default: 3) |
+
+- rank-flag가 true라면 상위 랭크 카드를 보여준다.(rank-data-size만큼 가져온다.)
 
 ### Success
 - status code : 200
@@ -95,16 +98,6 @@
 ```
 
 ### Fail
-
-#### Not Found Traveler
-- status code : 200
-- body
-
-| key | value | type | info | essential |
-|:---:|:-----:|:----:|:----:|:---------:|
-| code | 4004 | int | 응답 코드 | true |
-| msg | Not found traveler | string | 응답 메시지 | true |
-| timestamp | 2018-09-01T01:31:18 | string | 예외 발생 시간 | true |
 
 #### Not Found PlayLand
 - 댓글을 남길 playland가 존재하지 않을 경우
