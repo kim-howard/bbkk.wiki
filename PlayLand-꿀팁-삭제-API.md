@@ -14,6 +14,17 @@
 
 ### Fail
 
+#### Bad Request
+- 필수 파라미터가 존재하지않는 경우
+- status code : 400
+- body
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| code | 400 | int | 응답 코드 | true |
+| msg | Bad Request | string | 응답 메시지 | true |
+| timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
+
 #### Not found playLand
 - 꿀팁을 남긴 카드가 존재하지 않는 경우
 - status code : 200
@@ -22,7 +33,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 4004 | int | 응답 코드 | true |
-| msg | Internal Server Error | string | 응답 메시지 | true |
+| msg | Not found playLand | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Forbidden
@@ -33,7 +44,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | code | 403 | int | 응답 코드 | true |
-| msg | Internal Server Error | string | 응답 메시지 | true |
+| msg | Forbidden | string | 응답 메시지 | true |
 | timestamp | 2018-09-01T01:31:18 | string | 에러 발생 시간 | true |
 
 #### Internal ServerError
