@@ -6,7 +6,6 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| playland_id | 1 | int | 카드(관광지) pk | true |
 | traveler_id | 1 | int | 댓글 작성자 pk | true |
 | review_id | 1 | int | 꿀팁(댓글) pk | true |
 
