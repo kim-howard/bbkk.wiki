@@ -1,7 +1,7 @@
 ## PlayLand Bookmark Retreieve API
 
 ### Request
-- endpoint: GET /v1/playland/bookmark?traveler-id={id}
+- endpoint: GET /v1/bookmark?traveler-id={id}
 - query parameter
 
 | key | value | type | info | essential |
