@@ -1,7 +1,7 @@
 ## PlayLand Bookmark Delete API
 
 ### Request
-- endpoint: DELETE /v1/playland/bookmark
+- endpoint: DELETE /v1/bookmark
 - body
 
 | key | value | type | info | essential |
