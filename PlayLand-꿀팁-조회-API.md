@@ -17,6 +17,12 @@
 | rank-flag | true | boolean | 상위 꿀팁 옵션 | false (default: true) |
 | rank-data-size | 3 | int | 상위 꿀팁을 가져올 갯수 | false (default: 3) |
 
+- header
+
+| key | value | type | info | essential |
+|:---:|:-----:|:----:|:----:|:---------:|
+| uuid | akdjf-akjf-adkj-dakj | string | uuid | true |
+
 - rank-flag가 true라면 상위 랭크 카드를 보여준다.(rank-data-size만큼 가져온다.)
 **rank-falg가 false이면 popular_review는 null 값이다.**
 ```json
