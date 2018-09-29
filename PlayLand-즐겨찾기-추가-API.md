@@ -1,7 +1,7 @@
 ## PlayLand Bookmark Add API
 
 ### Request
-- endpoint: POST /v1/playland/bookmark
+- endpoint: POST /v1/bookmark
 - body
 
 | key | value | type | info | essential |
