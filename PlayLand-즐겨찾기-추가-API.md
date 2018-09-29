@@ -7,7 +7,7 @@
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
 | playland_id | 1 | int | 카드(관광지) pk | true |
-| traveler_id | 1 | int | traveler pk | true |
+| traveler_id | 1 | int | 여행자 pk | true |
 
 ### Success
 - status code : 204
