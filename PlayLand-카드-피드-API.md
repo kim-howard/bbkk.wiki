@@ -64,7 +64,7 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 14,
+          "review_cnt": 14,
           "created_at": "2018-09-24T09:00:36"
         },
         {
@@ -80,7 +80,7 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 12,
+          "review_cnt": 12,
           "created_at": "2018-09-24T09:00:40"
         },
         {
@@ -96,7 +96,7 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 7,
+          "review_cnt": 7,
           "created_at": "2018-09-24T09:00:35"
         }
       ],
@@ -114,7 +114,7 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 0,
+          "review_cnt": 0,
           "created_at": "2018-09-24T09:00:30"
         },
         {
@@ -130,7 +130,7 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 0,
+          "review_cnt": 0,
           "created_at": "2018-09-24T09:00:20"
         },
         {
@@ -146,7 +146,7 @@
             "nickname": "코딩하는 오징어",
             "property": "PROGRAMMER"
           },
-          "like_cnt": 0,
+          "review_cnt": 0,
           "created_at": "2018-09-24T09:00:15"
         }...
       ]
