@@ -1,4 +1,4 @@
-## PlayLand Bookmark Add API
+## PlayLand BookMark Add API
 
 ### Request
 - endpoint: POST /v1/bookmark
