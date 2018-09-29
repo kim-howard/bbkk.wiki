@@ -6,7 +6,7 @@
 
 | key | value | type | info | essential |
 |:---:|:-----:|:----:|:----:|:---------:|
-| traveler_id | 1 | int | 여행자 pk | true |
+| traveler-id | 1 | int | 여행자 pk | true |
 
 ### Success
 - status code : 200
