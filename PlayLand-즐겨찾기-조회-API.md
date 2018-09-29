@@ -53,7 +53,7 @@
 
 #### Bad Request
 - query parameter가 없는 경우
-- query parameter가 String인 경우
+- query parameter가 string인 경우
 - status code : 400
 - body
 
