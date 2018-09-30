@@ -1,7 +1,7 @@
 ## Feed PlayLand API
 
 ### Request
-- endpoint: GET /v1/playland/feed?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}
+- endpoint: GET /v1/playland/feed?cursor={cursor}&size={size}&rank-flag={rank-flag}&rank-data-size={rank-data-size}&season={season}
 - query parameter
 
 | key | value | type | info | essential |
@@ -10,6 +10,7 @@
 | size | 10 | int | 한번에 가져올 카드 수 | false (default: 10) |
 | rank-flag | true | boolean | 상위 카드 옵션 | false (default: true) |
 | rank-data-size | 3 | int | 상위 카드를 가져올 갯수 | false (default: 3) |
+| season | SPRING | 계절 enum(enum 참조) | 계절 | false (default: null) |
 
 - rank-flag가 true라면 상위 랭크 카드를 보여준다.(rank-data-size만큼 가져온다.)
 **rank-falg가 false이면 popular_data는 null 값이다.**
